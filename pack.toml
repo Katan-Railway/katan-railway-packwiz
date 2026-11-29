@@ -1,0 +1,13 @@
+name = "Katan Railway"
+author = "botamochi129"
+version = "0.1.0"
+pack-format = "packwiz:1.1.0"
+
+[index]
+file = "index.toml"
+hash-format = "sha256"
+hash = "d7dc02fc013920dac057a0a3ece1937a5b9f1e3a96dae7186c31f1a43d731d1b"
+
+[versions]
+fabric = "0.20.1"
+minecraft = "1.20.1"

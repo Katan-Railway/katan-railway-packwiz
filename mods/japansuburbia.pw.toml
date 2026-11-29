@@ -1,0 +1,13 @@
+name = "JapanSuburbia"
+filename = "japansuburbia-fabric-0.1.3-beta+1.20.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/xz9etLnr/versions/WBYCSTSO/japansuburbia-fabric-0.1.3-beta%2B1.20.1.jar"
+hash-format = "sha512"
+hash = "f119c7128064111398952d3cd0f5c173ef57fadd3b38134714e1175e4ccace8c9fc65b1daa222ed48cc04104d0b083e8f5a85ef3838944307dfd8cb02f8aa31f"
+
+[update]
+[update.modrinth]
+mod-id = "xz9etLnr"
+version = "WBYCSTSO"

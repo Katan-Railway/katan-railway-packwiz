@@ -1,0 +1,13 @@
+name = "MAGIC MTR Addon"
+filename = "MAGIC-1.6.0-1.20.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/B3xIUDOq/versions/ZhLgP5Gb/MAGIC-1.6.0-1.20.1.jar"
+hash-format = "sha512"
+hash = "1e4dbf5cd5ea45a7f5286665933c4606ee71795bf4e492c08f936b9ccae5c511c67a2c76df494e6a79f302c23456bcae9b43dddc48b1772f1817af33e5d694e8"
+
+[update]
+[update.modrinth]
+mod-id = "B3xIUDOq"
+version = "ZhLgP5Gb"

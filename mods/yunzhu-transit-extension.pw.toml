@@ -1,0 +1,13 @@
+name = "Yunzhu Transit Extension"
+filename = "Yunzhu-Transit-Extension-fabric-1.0.2-pre.3-hf1+1.20.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/nqMdKn6A/versions/nmKJe6Xz/Yunzhu-Transit-Extension-fabric-1.0.2-pre.3-hf1%2B1.20.1.jar"
+hash-format = "sha512"
+hash = "42021cec65b290083797ee490b81d6f2b67f6d0ef69ec7b3f218eee23d8187dea444f27ab11e5b67ed3f541e65b0391db8523b2307886ff213eaf37bb49e99b6"
+
+[update]
+[update.modrinth]
+mod-id = "nqMdKn6A"
+version = "nmKJe6Xz"
